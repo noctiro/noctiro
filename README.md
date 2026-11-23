@@ -7,7 +7,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=Noctiro&show_icons=true&count_private=true&hide=prs&theme=vue" align="right" />
 
-- 📚 My website: <https://www.noctiro.moe/>
+- 📚 My website: <https://noctiro.moe/>
 
 ### Skills and Technologies
 
