@@ -1,9 +1,8 @@
 ## Hello there! 👋
 
 [![blog.noctiro.moe](https://img.shields.io/badge/BLOG-Noctiro's%20Blog-blue?style=flat-square&logo=hexo&logoColor=white)](https://blog.noctiro.moe/)
-[![arch](https://img.shields.io/badge/OS-Arch-blue.svg?style=flat-square&logo=archlinux)](https://archlinux.org/)
-[![vscode](https://img.shields.io/badge/IDE-Visual%20Studio%20Code-blue?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
-[![IntelliJ IDEA](https://img.shields.io/badge/IDE-IntelliJ%20IDEA-orange?style=flat-square&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea)
+[![nixos](https://img.shields.io/badge/OS-NixOS-blue.svg?style=flat-square&logo=nixos&logoColor=white)](https://nixos.org/)
+[![zed](https://img.shields.io/badge/IDE-Zed-blue?style=flat-square&logo=zedindustries&logoColor=white)](https://zed.dev/)
 
 <img src="https://github-readme-stats.vercel.app/api?username=Noctiro&show_icons=true&count_private=true&hide=prs&theme=vue" align="right" />
 
