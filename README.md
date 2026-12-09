@@ -4,7 +4,7 @@
 [![nixos](https://img.shields.io/badge/OS-NixOS-blue.svg?style=flat-square&logo=nixos&logoColor=white)](https://nixos.org/)
 [![zed](https://img.shields.io/badge/IDE-Zed-blue?style=flat-square&logo=zedindustries&logoColor=white)](https://zed.dev/)
 
-<img src="https://github-readme-stats.vercel.app/api?username=Noctiro&show_icons=true&count_private=true&hide=prs&theme=vue" align="right" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&langs_count=4" align="right" />
 
 - 📚 My website: <https://noctiro.moe/>
 
