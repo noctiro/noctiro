@@ -1,4 +1,4 @@
-## Hello there! 👋
+## Hello there! <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="28" height="28" align="absmiddle"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=1E1F24&title_color=A8C7FA&text_color=E3E3E3&icon_color=A8C7FA" />
