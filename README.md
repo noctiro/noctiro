@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=1E1F24&title_color=A8C7FA&text_color=E3E3E3&icon_color=A8C7FA" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F&icon_color=0B57D0" />
-  <img align="right" width="44%" alt="Noctiro's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F&icon_color=0B57D0" />
+  <img align="right" width="430" alt="Noctiro's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F&icon_color=0B57D0" />
 </picture>
 
 I'm **Noctiro** — building across systems, security, cryptography, AI, and game development.
@@ -26,7 +26,7 @@ I'm **Noctiro** — building across systems, security, cryptography, AI, and gam
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=1E1F24&title_color=A8C7FA&text_color=E3E3E3" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F" />
-  <img align="right" width="44%" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F" />
+  <img align="right" width="430" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F" />
 </picture>
 
 ### Skills & Technologies
