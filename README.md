@@ -1,19 +1,48 @@
 ## Hello there! 👋
 
-[![blog.noctiro.moe](https://img.shields.io/badge/BLOG-Noctiro's%20Blog-blue?style=flat-square&logo=hexo&logoColor=white)](https://blog.noctiro.moe/)
-[![nixos](https://img.shields.io/badge/OS-NixOS-blue.svg?style=flat-square&logo=nixos&logoColor=white)](https://nixos.org/)
-[![zed](https://img.shields.io/badge/IDE-Zed-blue?style=flat-square&logo=zedindustries&logoColor=white)](https://zed.dev/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=1E1F24&title_color=A8C7FA&text_color=E3E3E3&icon_color=A8C7FA" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F&icon_color=0B57D0" />
+  <img align="right" width="44%" alt="Noctiro's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=noctiro&show_icons=true&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F&icon_color=0B57D0" />
+</picture>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&langs_count=4" align="right" />
+I'm **Noctiro** — building across systems, security, cryptography, AI, and game development.
 
-- 📚 My website: <https://noctiro.moe/>
+<p>
+  <a href="https://noctiro.moe/"><img height="26" src="https://img.shields.io/badge/Website-noctiro.moe-7C3AED?style=flat&labelColor=24292F" alt="Website" /></a>
+  <a href="https://blog.noctiro.moe/"><img height="26" src="https://img.shields.io/badge/Blog-Noctiro's%20Blog-EA580C?style=flat&labelColor=24292F&logo=hexo&logoColor=white" alt="Blog" /></a>
+  <br />
+  <a href="https://github.com/noctiro/nixos-config"><img height="26" src="https://img.shields.io/badge/OS-NixOS-5277C3?style=flat&labelColor=24292F&logo=nixos&logoColor=white" alt="NixOS Config" /></a>
+  <a href="https://zed.dev/"><img height="26" src="https://img.shields.io/badge/IDE-Zed-084CCF?style=flat&labelColor=24292F&logo=zedindustries&logoColor=white" alt="Zed" /></a>
+</p>
 
-### Skills and Technologies
+### Currently Working On
 
-[![rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+SmF2YTwvdGl0bGU+PHBhdGggc3Ryb2tlPSJ3aGl0ZSIgZD0iTTguODUxIDE4LjU2cy0uOTE3LjUzNC42NTMuNzE0YzEuOTAyLjIxOCAyLjg3NC4xODcgNC45NjktLjIxMSAwIDAgLjU1Mi4zNDYgMS4zMjEuNjQ2LTQuNjk5IDIuMDEzLTEwLjYzMy0uMTE4LTYuOTQzLTEuMTQ5TTguMjc2IDE1LjkzM3MtMS4wMjguNzYxLjU0Mi45MjRjMi4wMzIuMjA5IDMuNjM2LjIyNyA2LjQxMy0uMzA4IDAgMCAuMzg0LjM4OS45ODcuNjAyLTUuNjc5IDEuNjYxLTEyLjAwNy4xMy03Ljk0Mi0xLjIxOE0xMy4xMTYgMTEuNDc1YzEuMTU4IDEuMzMzLS4zMDQgMi41MzMtLjMwNCAyLjUzM3MyLjkzOS0xLjUxOCAxLjU4OS0zLjQxOGMtMS4yNjEtMS43NzItMi4yMjgtMi42NTIgMy4wMDctNS42ODggMC0uMDAxLTguMjE2IDIuMDUxLTQuMjkyIDYuNTczTTE5LjMzIDIwLjUwNHMuNjc5LjU1OS0uNzQ3Ljk5MWMtMi43MTIuODIyLTExLjI4OCAxLjA2OS0xMy42NjkuMDMzLS44NTYtLjM3My43NS0uODkgMS4yNTQtLjk5OC41MjctLjExNC44MjgtLjA5My44MjgtLjA5My0uOTUzLS42NzEtNi4xNTYgMS4zMTctMi42NDMgMS44ODcgOS41OCAxLjU1MyAxNy40NjItLjcgMTQuOTc3LTEuODJNOS4yOTIgMTMuMjFzLTQuMzYyIDEuMDM2LTEuNTQ0IDEuNDEyYzEuMTg5LjE1OSAzLjU2MS4xMjMgNS43Ny0uMDYyIDEuODA2LS4xNTIgMy42MTgtLjQ3NyAzLjYxOC0uNDc3cy0uNjM3LjI3Mi0xLjA5OC41ODdjLTQuNDI5IDEuMTY1LTEyLjk4Ni42MjMtMTAuNTIyLS41NjggMi4wODItMS4wMDYgMy43NzYtLjg5MiAzLjc3Ni0uODkyTTE3LjExNiAxNy41ODRjNC41MDMtMi4zNCAyLjQyMS00LjU4OS45NjgtNC4yODUtLjM1NS4wNzQtLjUxNS4xMzgtLjUxNS4xMzhzLjEzMi0uMjA3LjM4NS0uMjk3YzIuODc1LTEuMDExIDUuMDg2IDIuOTgxLS45MjggNC41NjIgMC0uMDAxLjA3LS4wNjIuMDktLjExOE0xNC40MDEgMHMyLjQ5NCAyLjQ5NC0yLjM2NSA2LjMzYy0zLjg5NiAzLjA3Ny0uODg4IDQuODMyLS4wMDEgNi44MzYtMi4yNzQtMi4wNTMtMy45NDMtMy44NTgtMi44MjQtNS41MzkgMS42NDQtMi40NjkgNi4xOTctMy42NjUgNS4xOS03LjYyN005LjczNCAyMy45MjRjNC4zMjIuMjc3IDEwLjk1OS0uMTUzIDExLjExNi0yLjE5OCAwIDAtLjMwMi43NzUtMy41NzIgMS4zOTEtMy42ODguNjk0LTguMjM5LjYxMy0xMC45MzcuMTY4IDAtLjAwMS41NTMuNDU3IDMuMzkzLjYzOSIvPjwvc3ZnPg==)](https://java.com/)
-[![nodejs](https://img.shields.io/badge/-Node.js-43853d?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![kotlin](https://img.shields.io/badge/-Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![html](https://img.shields.io/badge/-HTML-e34f26?style=flat-square&logo=html5&logoColor=white)](https://www.w3.org/html/)
-[![javascript](https://img.shields.io/badge/-JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=white)](https://www.w3.org/standards/webdesign/script)
-[![css](https://img.shields.io/badge/-CSS-1572b6?style=flat-square&logo=css3&logoColor=white)](https://www.w3.org/css)
+- 🦀 **[gnunet-rs](https://github.com/noctiro/gnunet-rs)** — Active Rust project
+- ⛏️ **Minecraft Server** — <a href="https://mcmik.top"><img height="20" src="https://img.shields.io/badge/Server-mcmik.top-2EA043?style=flat&labelColor=24292F" alt="mcmik.top" align="absmiddle" /></a>
+
+<br clear="both" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=1E1F24&title_color=A8C7FA&text_color=E3E3E3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F" />
+  <img align="right" width="44%" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=noctiro&layout=compact&langs_count=4&card_width=380&hide_border=true&border_radius=16&bg_color=F0F4F9&title_color=0B57D0&text_color=1F1F1F" />
+</picture>
+
+### Skills & Technologies
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cc%2Cswift%2Cjava%2Ckotlin%2Cnix&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cc%2Cswift%2Cjava%2Ckotlin%2Cnix&theme=light" />
+    <img height="42" alt="Rust, C, Swift, Java, Kotlin, Nix" src="https://skillicons.dev/icons?i=rust%2Cc%2Cswift%2Cjava%2Ckotlin%2Cnix&theme=light" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash%2Cnodejs%2Chtml%2Cjs%2Ccss&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bash%2Cnodejs%2Chtml%2Cjs%2Ccss&theme=light" />
+    <img height="42" alt="Shell (Bash), Node.js, HTML, JavaScript, CSS" src="https://skillicons.dev/icons?i=bash%2Cnodejs%2Chtml%2Cjs%2Ccss&theme=light" />
+  </picture>
+</p>
+
+<br clear="both" />
