@@ -9,8 +9,8 @@
 I'm **Noctiro** — building across systems, security, cryptography, AI, and game development.
 
 <p>
-  <a href="https://noctiro.moe/"><img height="26" src="https://img.shields.io/badge/Website-noctiro.moe-7C3AED?style=flat&labelColor=24292F" alt="Website" /></a>
-  <a href="https://blog.noctiro.moe/"><img height="26" src="https://img.shields.io/badge/Blog-Noctiro's%20Blog-EA580C?style=flat&labelColor=24292F&logo=hexo&logoColor=white" alt="Blog" /></a>
+  <a href="https://noctiro.moe/"><img height="26" src="https://img.shields.io/badge/Website-noctiro.moe-7C3AED?style=flat&labelColor=24292F&logo=homepage&logoColor=white" alt="Website" /></a>
+  <a href="https://blog.noctiro.moe/"><img height="26" src="https://img.shields.io/badge/Blog-Noctiro's%20Blog-EA580C?style=flat&labelColor=24292F&logo=astro&logoColor=white" alt="Blog" /></a>
   <br />
   <a href="https://github.com/noctiro/nixos-config"><img height="26" src="https://img.shields.io/badge/OS-NixOS-5277C3?style=flat&labelColor=24292F&logo=nixos&logoColor=white" alt="NixOS Config" /></a>
   <a href="https://zed.dev/"><img height="26" src="https://img.shields.io/badge/IDE-Zed-084CCF?style=flat&labelColor=24292F&logo=zedindustries&logoColor=white" alt="Zed" /></a>
